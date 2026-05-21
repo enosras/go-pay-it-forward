@@ -185,6 +185,7 @@ const dashboardHTML = `<!DOCTYPE html>
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         }
 
+
         .test-section h2 {
             color: #667eea;
             margin-bottom: 15px;
